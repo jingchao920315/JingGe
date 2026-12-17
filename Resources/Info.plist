@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>CFBundleExecutable</key><string>JingGe</string>
+    <key>CFBundleIdentifier</key><string>local.jingge.redactor</string>
+    <key>CFBundleName</key><string>净格</string>
+    <key>CFBundleDisplayName</key><string>净格</string>
+    <key>CFBundlePackageType</key><string>APPL</string>
+    <key>CFBundleIconFile</key><string>AppIcon</string>
+    <key>CFBundleShortVersionString</key><string>0.4.0</string>
+    <key>CFBundleVersion</key><string>4</string>
+    <key>CFBundleDevelopmentRegion</key><string>zh_CN</string>
+    <key>CFBundleLocalizations</key><array><string>zh-Hans</string></array>
+    <key>LSMinimumSystemVersion</key><string>14.0</string>
+    <key>LSUIElement</key><true/>
+    <key>NSHighResolutionCapable</key><true/>
+    <key>NSCameraUsageDescription</key><string>仅在你开启录屏摄像头画中画时使用相机。</string>
+    <key>NSMicrophoneUsageDescription</key><string>仅在你开始录音或开启录屏麦克风时采集声音。</string>
+    <key>NSAudioCaptureUsageDescription</key><string>在你开启录屏系统声音时录制电脑音频。</string>
+    <key>NSPrincipalClass</key><string>NSApplication</string>
+    <key>NSPasteboardUsageDescription</key><string>读取你主动粘贴的截图，以便在本机遮挡隐私。</string>
+</dict>
+</plist>
